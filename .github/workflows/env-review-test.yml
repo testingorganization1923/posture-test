@@ -1,0 +1,10 @@
+name: env-review-test
+on: push
+permissions:
+  contents: read
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    environment: bci-test
+    steps:
+      - run: echo "the environment was released"
